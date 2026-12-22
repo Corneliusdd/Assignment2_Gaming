@@ -1,0 +1,11 @@
+NovaFox; ranked; won; 35; RNK-101
+PixelWolf; casual; lost; 10; CAS-102
+NovaFox; ranked; lost; 15; RNK-103
+ShadowByte; ranked; won; 45; RNK-104
+EchoViper; ranked; won; 30; RNK-105
+PixelWolf; casual; won; 20; CAS-106
+ShadowByte; casual; lost; 10; CAS-107
+EchoViper; ranked; won; 50; RNK-108
+NovaFox; ranked; won; 35; RNK-101
+
+Meowl; ranked; won; 67; RNK-167

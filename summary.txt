@@ -1,0 +1,5 @@
+Gaming Match Records (pts)
+Count: 9
+Total: 250 pts
+Min: 10 pts
+Max: 50 pts
